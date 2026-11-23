@@ -106,6 +106,9 @@ Previously Jr. Software Engineer at AskTuring.ai, where I owned the Eval Service
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahammadnafiz&theme=transparent" alt="Top languages" />
 </p>
 
+[![ahammadnafiz's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=ahammadnafiz&year=2026)](https://gitshine.com/wrapped/ahammadnafiz)
+
+
 ### Recognition
 
 Champion, IC6 University Innovation Hub Program (BDT 60,000 pre-seed) · Best Prototype, Blockchain Olympiad at UIU CSE Fest 2025 · Champion, UIU CSE Project Show Spring 2024 · 1st Runners Up, Data Innovators Challenge 2024
