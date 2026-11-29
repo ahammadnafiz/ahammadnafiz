@@ -106,8 +106,6 @@ Previously Jr. Software Engineer at AskTuring.ai, where I owned the Eval Service
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ahammadnafiz&theme=transparent" alt="Top languages" />
 </p>
 
-[![ahammadnafiz's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=ahammadnafiz&year=2026)](https://gitshine.com/wrapped/ahammadnafiz)
-
 
 ### Recognition
 
