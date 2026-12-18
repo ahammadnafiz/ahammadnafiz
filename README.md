@@ -2,11 +2,11 @@
 
 <p align="center">
   Data Science student and ML engineer based in Dhaka, Bangladesh.<br>
-  Building RAG systems, LLM agents, and memory infrastructure. Interested in mechanistic interpretability.
+  Building RAG systems, LLM agents, and memory infrastructure. Working toward research in mechanistic interpretability.
 </p>
 
 <p align="center">
-  <a href="https://ahammadnafiz.github.io/portfolio/"><img height="20" src="https://cdn.simpleicons.org/githubpages/24292f/e6edf3" alt="Portfolio" /></a>
+  <a href="https://ahammadnafiz.com"><img height="20" src="https://cdn.simpleicons.org/googlechrome/24292f/e6edf3" alt="Portfolio" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/ahammadnafiz"><img height="20" src="https://cdn.simpleicons.org/github/24292f/e6edf3" alt="GitHub" /></a>
   &nbsp;&nbsp;
@@ -21,30 +21,38 @@
 
 ### Now
 
-- **Associate Product Engineer, DeepDive** at Markopolo AI, an AI social listening and narrative intelligence platform
-- **Research Assistant** at United International University, working on autonomous agents and multi-agent systems
-- **B.Sc. in Data Science**, United International University
+- **Associate Product Engineer, DeepDive** at Markopolo AI, building an AI social listening platform, an AEO visibility tool, and an AI data analysis agent across a TypeScript and Python LLM stack
+- **B.Sc. in Data Science**, United International University (2023 – present)
 
-Previously Jr. Software Engineer at AskTuring.ai, where I owned the Eval Service and admin dashboard and architected Deepen Answer: a production RAG pipeline combining extended-thinking LLMs, an agentic gap-fill layer, and hybrid BM25 + vector search with reciprocal rank fusion.
+**Previously**
+
+- **Jr. Software Engineer, AskTuring.ai** (Sep 2025 – May 2026). Owned the Eval Service and admin dashboard, automating RAG benchmark evaluation across HotpotQA, MuSiQue, FinQA, and CUAD. Architected Deepen Answer: a production RAG pipeline combining extended-thinking LLMs, an agentic gap-fill layer, and hybrid BM25 + vector search with reciprocal rank fusion.
+- **Research Assistant, United International University** (Dec 2025 – Feb 2026). Autonomous agents and multi-agent systems, contributing to work on LLM applications, information retrieval, and agentic workflow design.
 
 ### Projects
 
-**[fizzlabai](https://github.com/ahammadnafiz/fizzlabai)** · Deep research agent running a deterministic 8-phase pipeline over the open web, returning cited Markdown with a full execution trace. FastAPI, LangGraph, Postgres/pgvector, OpenTelemetry.
+**[Atlas](https://github.com/tryatlas/atlas)** · Core contributor to an open-source agentic IDE (Rust, Tauri, React, 9.4k+ stars) that links commits to LLM agent sessions. Built Team Timeline, Org Agent, and Atlas Memory, a multi-agent memory layer with HNSW vector search.
 
-**[Engram](https://github.com/ahammadnafiz/engram)** · Persistent memory infrastructure for AI agents. Hybrid search, graph traversal, and durable task ledgers. Cuts LLM context cost up to 22x while holding 90%+ accuracy on LongMemEval, LoCoMo, and BEAM.
+**[fizzlabai](https://github.com/ahammadnafiz/fizzlabai)** · Deep research agent running a deterministic 8-phase pipeline over the open web, returning cited Markdown with a full execution trace. Per-phase LLM routing on FastAPI, LangGraph, Postgres/pgvector, with OpenTelemetry tracing into Grafana, Tempo, and Loki.
+
+**[Engram](https://github.com/ahammadnafiz/engram)** · Persistent memory infrastructure for AI agents. Hybrid search (BM25 + vector + RRF), graph traversal, and durable task ledgers on PostgreSQL. Cuts LLM context cost up to 15x while holding 90%+ accuracy on LongMemEval, LoCoMo, and BEAM.
+
+**[Buyziz](https://buyziz.com)** · AI commerce platform. Built the multimodal Bangla/English sales agent and the store builder, and led product engineering for the multi-tenant e-commerce SaaS.
 
 **[Personal Knowledge Assistant](https://github.com/ahammadnafiz/Personal-Knowledge-Assistant)** · Multi-agent RAG with confidence-based routing, knowledge-strip decomposition, and automatic web-search fallback.
+
+**[FizTorch](https://github.com/ahammadnafiz/FizTorch)** · NumPy deep learning framework built from scratch, with an autograd engine, core layers, and an Adam optimizer, validated on MNIST and California Housing.
 
 **[Analyzia](https://github.com/ahammadnafiz/Analyzia)** · LangChain agent that turns plain-English questions over CSV data into pandas analysis and Plotly visualizations.
 
 **[SmartPrice Intelligence](https://github.com/ahammadnafiz/SmartPrice-Intelligence)** · 10,000+ smartphone listings scraped across 37 brands, then CatBoost/XGBoost models on 50+ engineered features (R² = 0.772).
 
-**[FizTorch](https://github.com/ahammadnafiz/FizTorch)** · NumPy deep learning framework built from scratch, with an autograd engine, core layers, and an Adam optimizer.
-
 ### Stack
 
 <p align="center">
   <img height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" />
+  &nbsp;
+  <img height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" />
   &nbsp;
   <img height="34" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" />
   &nbsp;
@@ -84,7 +92,7 @@ Previously Jr. Software Engineer at AskTuring.ai, where I owned the Eval Service
 </p>
 
 <p align="center">
-  <sub>Also: LangGraph · LlamaIndex · CrewAI · vLLM · XGBoost · CatBoost · pgvector · FAISS · Pinecone · Weaviate · MLflow · Weights &amp; Biases · DVC</sub>
+  <sub>Also: CUDA · LangGraph · LlamaIndex · CrewAI · AutoGen · vLLM · ONNX · TensorRT · LoRA/QLoRA · XGBoost · CatBoost · pgvector · FAISS · Chroma · Pinecone · Weaviate · MLflow · Weights &amp; Biases · DVC · OpenTelemetry</sub>
 </p>
 
 ### Stats
@@ -109,4 +117,7 @@ Previously Jr. Software Engineer at AskTuring.ai, where I owned the Eval Service
 
 ### Recognition
 
-Champion, IC6 University Innovation Hub Program (BDT 60,000 pre-seed) · Best Prototype, Blockchain Olympiad at UIU CSE Fest 2025 · Champion, UIU CSE Project Show Spring 2024 · 1st Runners Up, Data Innovators Challenge 2024
+- **Champion**, IC6 University Innovation Hub Program, UIU cohort (Oct 2025) · BDT 60,000 pre-seed funding after a 15-week program
+- **Best Prototype**, Blockchain Olympiad at UIU CSE Fest (Jan 2025) · Team Auctra
+- **Champion**, UIU CSE Project Show, Spring 2024 · Predicta, an end-to-end data analysis and ML platform
+- **1st Runners Up**, Data Innovators Challenge 2024 · Sales analytics track
